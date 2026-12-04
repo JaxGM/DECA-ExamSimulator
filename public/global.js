@@ -1,6 +1,6 @@
 export const 
-    cdcDate = "2026-03-06",
-    icdcDate = "2026-04-27",
+    cdcDate = "2027-03-04",
+    icdcDate = "2027-04-17",
     hardCodedData = [
     [
         "BUSINESS ADMINISTRATION CORE EXAM",
